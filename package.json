@@ -1,0 +1,22 @@
+{
+  "name": "e-voting-using-blockchain",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local college demonstration of an e-voting application with Flask and Ethereum.",
+  "scripts": {
+    "deploy": "node scripts/deploy.js",
+    "demo": "node scripts/start.js",
+    "presentation": "node scripts/make_presentation.js"
+  },
+  "dependencies": {
+    "ganache": "7.9.2",
+    "pptxgenjs": "^3.12.0",
+    "solc": "0.8.39",
+    "web3": "^4.16.0"
+  },
+  "overrides": {
+    "image-size": "2.3.0",
+    "tmp": "0.2.7",
+    "zod": "4.6.7"
+  }
+}

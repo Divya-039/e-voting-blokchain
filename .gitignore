@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+instance/*.sqlite3
+instance/*.sqlite3-shm
+instance/*.sqlite3-wal
+node_modules/
+artifacts/election.json
+.env
+.env.*
+!.env.example
